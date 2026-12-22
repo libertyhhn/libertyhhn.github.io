@@ -12,7 +12,13 @@ share: false
 <ol>
 <h1>Selected Publications</h1>
 <p>
-Summary of my publications (by Dec., 2025): I have published 21 papers including 14 peer-reviewed journal papers (8 SCI JCR-Q1 papers), 7 peer-reviewed conference papers (including 3 toptier AI conference papers: 1 ICML, 1 NeurIPS and 1 CVPR). These papers have received over 200 citations (Source: Google Scholar). My h-index is 11 and i10-index is 11.
+Summary of my publications (by Dec., 2026): I have published 23 papers including 14 peer-reviewed journal papers (8 SCI JCR-Q1 papers), 9 peer-reviewed conference papers (including 5 toptier AI conference papers: 2 ICLR, 1 ICML, 1 NeurIPS and 1 CVPR). These papers have received over 200 citations (Source: Google Scholar). My h-index is 11 and i10-index is 11.
+<li>
+	Y. Qiu, A. Wang, <b>H.</b> <b>Huang</b>, G. Zhou and Q. Zhao, "Hierarchical Multi-Subspace Low-Rank Compression for Large Language Models", The Fifteenth International Conference on Learning Representations (ICLR), 2027. 
+</li><br>
+<li>
+	Z. Chen, K. Zhou, <b>H.</b> <b>Huang</b>, Y. Xiu, J. Li and G. Tan, "PAIR3D: Learning Physics-Aligned and Visually Consistent 3D Scene Layouts from Verifiable Rewards", The Fifteenth International Conference on Learning Representations (ICLR), 2027. 
+</li><br>
 <li>
 	A. Wang, Y. Qiu, <b>H.</b> <b>Huang</b>, Z. Jin, G. Zhou and Q. Zhao, "Towards a Geometric Understanding of Tensor Learning via the t-Product", The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS), 2025. 
 	<a href="https://neurips.cc/virtual/2025/poster/120278" style="text-decoration:underline;">[Paper]</a>			
