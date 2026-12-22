@@ -3,7 +3,7 @@ layout: page
 permalink: /gallery/
 title: Photography
 tags: [photography, gallery]
-modified: 12-17-2025
+modified: 12-24-2025
 comments: false
 share: false
 ---
@@ -113,11 +113,28 @@ share: false
 </style>
 
 <p class="gallery-intro">
-  📷 Photography is one of my passions. Here I share some moments I've captured during my travels and daily life.
+  📷 Photography is one of my passions. Here I share some moments I've captured from my travels and academic life.
 </p>
 
-<h2 class="gallery-category">🌏 Travel</h2>
+<h2 class="gallery-category">🌅 Landscapes</h2>
 <div class="gallery-container">
+
+  <div class="gallery-item" onclick="openLightbox(this)">
+    <img src="{{ site.url }}/images/gallery/Otaru.jpeg" alt="Otaru View from Tenguyama">
+    <div class="caption">
+      <h3>Otaru View from Tenguyama</h3>
+      <p>Otaru, Hokkaido · 2026</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" onclick="openLightbox(this)">
+    <img src="{{ site.url }}/images/gallery/qingdao.jpeg" alt="Laoshan Scenic View, Qingdao">
+    <div class="caption">
+      <h3>Laoshan Scenic View</h3>
+      <p>Qingdao, China · 2026</p>
+    </div>
+  </div>
+
   <div class="gallery-item" onclick="openLightbox(this)">
     <img src="{{ site.url }}/images/gallery/OdaibaNight.jpg" alt="Tokyo Tower Night View from Odaiba">
     <div class="caption">
@@ -127,26 +144,42 @@ share: false
   </div>
 
   <div class="gallery-item" onclick="openLightbox(this)">
-    <img src="{{ site.url }}/images/gallery/travel-1.jpg" alt="Travel Photo 1">
+    <img src="{{ site.url }}/images/gallery/OdaibaFireworkShow.JPG" alt="Odaiba Firework Show">
     <div class="caption">
-      <h3>Tokyo, Japan</h3>
-      <p>2025</p>
+      <h3>Odaiba Firework Show</h3>
+      <p>Odaiba, Tokyo · 2025<br><strong>🏆 Grand Prize Winner - 2025 TIEC Photo Contest</strong><br><a href="https://www.facebook.com/photo?fbid=858450030165093&set=pcb.858457793497650" target="_blank">Source</a></p>
+    </div>
+  </div>
+
+  <div class="gallery-item" onclick="openLightbox(this)">
+    <img src="{{ site.url }}/images/gallery/Ogimachi.JPG" alt="Ogimachi, Shirakawa-go">
+    <div class="caption">
+      <h3>Shirakawa-go</h3>
+      <p>Ogimachi, Japan · 2025</p>
     </div>
   </div>
   
   <div class="gallery-item" onclick="openLightbox(this)">
-    <img src="{{ site.url }}/images/gallery/travel-2.jpg" alt="Travel Photo 2">
+    <img src="{{ site.url }}/images/gallery/Sydney.jpg" alt="Sydney, Australia">
     <div class="caption">
-      <h3>Vienna, Austria</h3>
-      <p>ICML 2024</p>
+      <h3>Sydney</h3>
+      <p>Sydney, Australia · 2025</p>
     </div>
   </div>
   
   <div class="gallery-item" onclick="openLightbox(this)">
-    <img src="{{ site.url }}/images/gallery/travel-3.jpg" alt="Travel Photo 3">
+    <img src="{{ site.url }}/images/gallery/Karlskirche.jpg" alt="Karlskirche, Vienna">
     <div class="caption">
-      <h3>Guangzhou, China</h3>
-      <p>My hometown</p>
+      <h3>Karlskirche, Vienna</h3>
+      <p>Vienna, Austria · 2025<br>Attended Vivaldi's Four Seasons here - an amazing classical concert! As a violin enthusiast, it was unforgettable.</p>
+    </div>
+  </div>
+  
+  <div class="gallery-item" onclick="openLightbox(this)">
+    <img src="{{ site.url }}/images/gallery/KunigamiOkinawa.jpg" alt="Kunigami, Okinawa">
+    <div class="caption">
+      <h3>Manza-mo, Okinawa</h3>
+      <p>Kunigami, Okinawa · 2025</p>
     </div>
   </div>
 </div>
@@ -154,40 +187,39 @@ share: false
 <h2 class="gallery-category">🎓 Academic Life</h2>
 <div class="gallery-container">
   <div class="gallery-item" onclick="openLightbox(this)">
-    <img src="{{ site.url }}/images/gallery/academic-1.jpg" alt="Academic Photo 1">
+    <img src="{{ site.url }}/images/gallery/RikenWakoFall.jpg" alt="Riken Wako Fall">
     <div class="caption">
-      <h3>RIKEN AIP</h3>
-      <p>Research lab</p>
+      <h3>Riken Wako Fall</h3>
+      <p>RIKEN, Wako · Fall 2025</p>
     </div>
   </div>
   
   <div class="gallery-item" onclick="openLightbox(this)">
-    <img src="{{ site.url }}/images/gallery/academic-2.jpg" alt="Academic Photo 2">
+    <img src="{{ site.url }}/images/gallery/SydneyU.jpg" alt="Sydney University">
     <div class="caption">
-      <h3>Conference Presentation</h3>
-      <p>2024</p>
+      <h3>Sydney University</h3>
+      <p>Sydney, Australia · 2025</p>
+    </div>
+  </div>
+  
+  <div class="gallery-item" onclick="openLightbox(this)">
+    <img src="{{ site.url }}/images/gallery/Melbourne.jpeg" alt="Melbourne City View from University of Melbourne">
+    <div class="caption">
+      <h3>Melbourne City View</h3>
+      <p>Melbourne, Australia · 2025<br>From the University of Melbourne - amazing views!</p>
+    </div>
+  </div>
+  
+  <div class="gallery-item" onclick="openLightbox(this)">
+    <img src="{{ site.url }}/images/gallery/TokyoU.jpeg" alt="Autumn at University of Tokyo">
+    <div class="caption">
+      <h3>Autumn at University of Tokyo</h3>
+      <p>Tokyo, Japan · Autumn 2025</p>
     </div>
   </div>
 </div>
 
-<h2 class="gallery-category">🌅 Landscapes</h2>
-<div class="gallery-container">
-  <div class="gallery-item" onclick="openLightbox(this)">
-    <img src="{{ site.url }}/images/gallery/landscape-1.jpg" alt="Landscape 1">
-    <div class="caption">
-      <h3>Sunset</h3>
-      <p>Nature beauty</p>
-    </div>
-  </div>
-  
-  <div class="gallery-item" onclick="openLightbox(this)">
-    <img src="{{ site.url }}/images/gallery/landscape-2.jpg" alt="Landscape 2">
-    <div class="caption">
-      <h3>Mountain View</h3>
-      <p>Hiking trip</p>
-    </div>
-  </div>
-</div>
+
 
 <!-- Lightbox -->
 <div class="lightbox" id="lightbox" onclick="closeLightbox()">

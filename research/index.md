@@ -12,7 +12,7 @@ share: false
 <ol>
 <h1>Selected Publications</h1>
 <p>
-Summary of my publications (by Dec., 2026): I have published 23 papers including 14 peer-reviewed journal papers (8 SCI JCR-Q1 papers), 9 peer-reviewed conference papers (including 5 toptier AI conference papers: 2 ICLR, 1 ICML, 1 NeurIPS and 1 CVPR). These papers have received over 200 citations (Source: Google Scholar). My h-index is 11 and i10-index is 11.
+Summary of my publications (by Dec., 2026): I have published 24 papers including 14 peer-reviewed journal papers (9 SCI JCR-Q1 papers), 10 peer-reviewed conference papers (including 6 toptier AI conference papers: 2 ICLR, 2 ICML, 1 NeurIPS and 1 CVPR). These papers have received over 300 citations (Source: Google Scholar). My h-index is 11 and i10-index is 14.
 <li>
 	Y. Qiu, A. Wang, <b>H.</b> <b>Huang</b>, G. Zhou and Q. Zhao, "Hierarchical Multi-Subspace Low-Rank Compression for Large Language Models", The Fifteenth International Conference on Learning Representations (ICLR), 2027. 
 </li><br>
@@ -71,127 +71,29 @@ Summary of my publications (by Dec., 2026): I have published 23 papers including
 <br>
   </p> 
 	<h1>Services</h1>
- <ul>
-	 <h2>Conferences</h2>
-	<p>
-		<li> 
-	Reviewer for Annual Conference on Neural Information Processing Systems (NeurIPS) 2025 
-				</li>
-	 </p> 
-	<p>
-		<li> 
-	Reviewer for International Conference on Machine Learning (ICML) 2025, 2022
-				</li>
-	 </p> 
-	<p>
-		<li> 
-	Reviewer for International Conference on Learning Representations (ICLR) 2025 
-				</li>
-	 </p> 
-	<p>
-		<li> 
-	Area Chairs for ICLR 2025 Workshop DeLTa 
-				</li>
-	 </p>  
-	<p>
-		<li> 
-	Reviewer for IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR) 2024 
-				</li>
-	 </p> 
-	<p>
-		<li> 
-	Program Committee for International Joint Conference on Artificial Intelligence (IJCAI) 2026, 2025 
-				</li>
-	 </p> 
-	<p>
-		<li> 
-	Program Committee for Annual AAAI Conference on Artificial Intelligence (AAAI) 2026, 2025 
-				</li>
-	 </p> 
-	<p>
-		<li> 
-	Program Committee for European Conference on Artificial Intelligence (ECAI) 2025 
-				</li>
-	 </p> 
-	 <p>
-		<li> 
-	Reviewer for Asian Conference on Machine Learning (ACML) 2024, 2023 
-				</li>
-	 </p> 
-	 <p>
-		<li> 
-	Reviewer for IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP) 2024 
-				</li>
-	 </p> 
-	<p>
-		<li> 
-	International Volunteer for The Conference on Web and Internet Economics (WINE) 2020 
-	</li><br>
-	 </p> 
- <h2>Journals</h2>
-	<p>
-<li>  
-	Reviewer for IEEE Transactions on Neural Networks and Learning Systems (TNNLS) 
-	</li>
-	 </p> 
-	<p>
-<li>  
-	Reviewer for IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMCA) 
-	</li>
-	 </p> 
-	<p>
-<li>  
-	Reviewer for IEEE Transactions on Signal Processing (TSP) 
-	</li>
-	 </p> 
-	<p>
-<li>  
-	Reviewer for IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) 
-	</li>
-	 </p> 
-	<p>
-<li>  
-	Reviewer for Pattern Recognition (PR) 
-	</li>
-	 </p> 
-	<p>
-<li> 
-	Reviewer for Neural Network (NN)
-	</li>
-	 </p> 
-	 <p>
-<li> 
-	Reviewer for Knowledge-Based Systems (KBS)
-	</li>
-	 </p> 
-	 <p>
-<li> 
-	Reviewer for The Journal of Supercomputing
-	</li>
-	 </p> 
-<p>
-	<li> 
-		Reviewer for International Journal of Machine Learning and Cybernetics (IJMLC)
-	</li>
-</p> 
-	 <p>
-		<li> 
-			Reviewer for Neural Processing Letters (NPL)
-		</li>
-	 </p> 
-	 <p>
-<li> 
-	Reviewer for Knowledge and Information Systems (KIS) 
-	</li>
-	 </p> 
-	 </ul>
+	<h2>Conferences</h2>
+	<p>Reviewer for NeurIPS, ICML, ICLR, CVPR, ACML, and ICASSP; Program Committee Member for IJCAI, AAAI, and ECAI; Area Chair for ICLR and ICLR Workshop DeLTa; International Volunteer for WINE.</p>
+	<h2>Journals</h2>
+	<p>Reviewer for IEEE Transactions on Neural Networks and Learning Systems, IEEE Transactions on Systems, Man, and Cybernetics: Systems, IEEE Transactions on Signal Processing, IEEE Transactions on Circuits and Systems for Video Technology, Pattern Recognition, Neural Network, Knowledge-Based Systems, The Journal of Supercomputing, International Journal of Machine Learning and Cybernetics, Neural Processing Letters, Knowledge and Information Systems, Information Fusion, Neurocomputing, Information Sciences, and International Journal of Approximate Reasoning.</p>
 <h1>Talks</h1>
    <p>
    <ul>
+   	<li>
+		[2024.09.10] <a href="https://tongliang-liu.github.io/aiworkshop" style="text-decoration:underline;"> AI Workshop</a>   University of Sydney
+	</li>
 	<li>
 		[2024.09.10] <a href="https://c5dc59ed978213830355fc8978.doorkeeper.jp/events/177302" style="text-decoration:underline;"> Tensor Learning Team Seminar</a>   (online), RIKEN AIP
 	</li>
 	<li>
 		[2024.05.27]  Tensor Analysis and Machine Intelligence Lab Seminar, Guangdong University of Technology
 	</li><br>
+   </ul>  
+
+<h1>Grants</h1>
+   <p>
+   <ul>
+   	<li>
+		[2026 - 2028] JSPS, KAKENHI, Early-Career Scientists
+	</li>
+	<br>
    </ul>  
